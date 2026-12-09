@@ -10,7 +10,7 @@
 
 
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 
 [![Awesome](https://awesome.re)](https://github.com)
 
@@ -22,7 +22,7 @@
 
 [![License: MIT](https://shields.io)](LICENSE)
 
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 
 
@@ -180,13 +180,18 @@ Below is a detailed comparison of commercial SaaS platforms for Carbon Dioxide R
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory helpful for your carbon removal, dMRV, or climate tech work, please consider giving the repository a ⭐ star!
+Thank you for exploring **Awesome Carbon Removal & Climate Tech**! 🙏 If you find this curated directory helpful, please consider:
+
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your network and climate tech community
+- ☕ **Buying a coffee / Sponsoring** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
