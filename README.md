@@ -1,6 +1,8 @@
-# Awesome-Carbon-Removal-Climate-Tech
+# 🌍 Awesome-Carbon-Removal-Climate-Tech
 
-## Top Carbon Removal & Climate Tech Ecosystem
+![Awesome Carbon Removal & Climate Tech Banner](assets/banner.svg)
+
+## 🌱 Top Carbon Removal (CDR), Digital MRV (dMRV) & Climate Tech Ecosystem
 
 
 
@@ -118,7 +120,7 @@ This repository tracks the end-to-end carbon removal and climate tech stack:
 
 
 
-> The global Carbon Dioxide Removal (CDR), carbon credit intelligence, and climate software market is scaling rapidly toward **$10B–$50B+ over the next decade**, catalyzed by advance market commitments like **Frontier** (founded by Stripe, Alphabet, Shopify, Meta, and McKinsey) and corporate net-zero compliance. While **Stripe Climate** and **Patch** power programmatic API-driven CDR purchases and **Sylvera** and **Pachama** bring satellite-grade transparency to nature-based and engineered credits, enterprise platforms (**Watershed**, **Persefoni**, **Sweep**, **Greenly**, **Plan A**, **Sinai**) integrate carbon removal into holistic decarbonization roadmaps—supported by an expansive open-source geospatial and climate modeling ecosystem.
+> The global Carbon Dioxide Removal (CDR), carbon credit intelligence, and climate software market is scaling rapidly toward **$10B–$50B+ over the next decade**, catalyzed by advance market commitments like **Frontier** (founded by Stripe, Alphabet, Shopify, Meta, and McKinsey) and corporate net-zero compliance. The sector is **moderately fragmented** across specialized layers—programmatic CDR procurement (**Stripe Climate**, **Patch**), satellite dMRV & ratings (**Sylvera**, **Pachama**), and enterprise carbon accounting (**Watershed**, **Persefoni**, **Sweep**, **Greenly**)—rather than winner-take-all, supported by an expansive open-source geospatial and climate modeling ecosystem.
 
 
 
@@ -149,3 +151,51 @@ Below is a detailed comparison of commercial SaaS platforms for Carbon Dioxide R
 | **[Greenly](https://greenly.earth)** | **~$250M+ Valuation** ($75M+ raised, Series B) | 🟢 SMB and mid-market climate suite combining automated GHG accounting, Life Cycle Assessments (LCA), and certified reforestation/CDR contribution projects. | Automated Scope 1–3 footprinting, product LCA & certified carbon offset/CDR marketplace | **~$3,500–$6,000+/year** (SMB/Startup plans; scales with headcount & LCA scope) | **Free Carbon Footprint Simulator** & custom platform walkthrough |
 
 | **[Patch](https://patch.io)** | **~$200M+ Valuation** ($84M+ raised, Series B) | ⚡ Unified API and marketplace for scaling **Carbon Dioxide Removal (CDR)** and carbon credit portfolios, enabling instant per-transaction neutralization and multi-year offtakes. | REST API & dashboard across 100+ vetted CDR & nature-based projects (`Biochar`, `DAC`, `ERW`) | **$0/month** (API sandbox); pay-per-ton CDR orders + tiered enterprise fee | **Free Developer Sandbox** (Full API keys & test-mode carbon removal orders) |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+> 💡 **Note:** Repositories are ranked by GitHub star count (descending). Click any star badge to view the repository's stargazers.
+
+| Repository | Stars | Category | Description & Climate Tech Capabilities |
+|:---|:---|:---|:---|
+| **[GDAL](https://github.com/OSGeo/gdal)** | [![GitHub stars](https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white)](https://github.com/OSGeo/gdal/stargazers) | 🌍 Geospatial & Raster | Foundational translator library for raster and vector geospatial data formats powering satellite dMRV pipelines. |
+| **[TorchGeo](https://github.com/microsoft/torchgeo)** | [![GitHub stars](https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white)](https://github.com/microsoft/torchgeo/stargazers) | 🛰️ Earth Observation AI | PyTorch domain library for geospatial datasets, satellite imagery, and biomass/deforestation ML models. |
+| **[Rasterio](https://github.com/rasterio/rasterio)** | [![GitHub stars](https://img.shields.io/github/stars/rasterio/rasterio?style=social&color=white)](https://github.com/rasterio/rasterio/stargazers) | 🗺️ Geospatial Python | Clean, Pythonic API for reading and writing GeoTIFF and satellite raster datasets in carbon MRV workflows. |
+| **[PyPSA](https://github.com/PyPSA/PyPSA)** | [![GitHub stars](https://img.shields.io/github/stars/PyPSA/PyPSA?style=social&color=white)](https://github.com/PyPSA/PyPSA/stargazers) | ⚡ Energy & Grid Modeling | Python for Power System Analysis—open-source toolbox for simulating and optimizing decarbonized power grids. |
+| **[Electricity Maps](https://github.com/electricitymaps/electricitymaps-contrib)** | [![GitHub stars](https://img.shields.io/github/stars/electricitymaps/electricitymaps-contrib?style=social&color=white)](https://github.com/electricitymaps/electricitymaps-contrib/stargazers) | 🔌 Grid Carbon Intensity | Real-time and historical electricity carbon-intensity data and parsers for 24/7 clean energy accounting. |
+| **[CodeCarbon](https://github.com/mlco2/codecarbon)** | [![GitHub stars](https://img.shields.io/github/stars/mlco2/codecarbon?style=social&color=white)](https://github.com/mlco2/codecarbon/stargazers) | 💻 Compute Carbon | Lightweight Python package to estimate and track `CO2` emissions from machine learning and cloud compute. |
+| **[Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint)** | [![GitHub stars](https://img.shields.io/github/stars/cloud-carbon-footprint/cloud-carbon-footprint?style=social&color=white)](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint/stargazers) | ☁️ Cloud Emissions | Open-source tool to measure, monitor, and reduce cloud computing carbon emissions across AWS, GCP, and Azure. |
+| **[Clay Foundation Model](https://github.com/Clay-foundation/model)** | [![GitHub stars](https://img.shields.io/github/stars/Clay-foundation/model?style=social&color=white)](https://github.com/Clay-foundation/model/stargazers) | 🌍 Earth AI Foundation | Open-source geospatial foundation model trained on Earth observation imagery for planetary-scale monitoring. |
+| **[Prithvi (NASA / IBM)](https://github.com/NASA-IMPACT/hls-foundation-os)** | [![GitHub stars](https://img.shields.io/github/stars/NASA-IMPACT/hls-foundation-os?style=social&color=white)](https://github.com/NASA-IMPACT/hls-foundation-os/stargazers) | 🛰️ Satellite Foundation | Geospatial foundation model pre-trained on Harmonized Landsat Sentinel-2 (HLS) data for land-use & burn-scar mapping. |
+| **[OpenLCA](https://github.com/GreenDelta/olca-app)** | [![GitHub stars](https://img.shields.io/github/stars/GreenDelta/olca-app?style=social&color=white)](https://github.com/GreenDelta/olca-app/stargazers) | ♻️ Life Cycle Assessment | Open-source Life Cycle Assessment (LCA) and sustainability modeling software for product carbon footprints. |
+| **[Climate Action Data Trust (CADT)](https://github.com/Chia-Network/cadt)** | [![GitHub stars](https://img.shields.io/github/stars/Chia-Network/cadt?style=social&color=white)](https://github.com/Chia-Network/cadt/stargazers) | 📑 Open Carbon Registry | World Bank–backed decentralized metadata layer harmonizing carbon registries to prevent double-counting. |
+| **[Regen Ledger](https://github.com/regen-network/regen-ledger)** | [![GitHub stars](https://img.shields.io/github/stars/regen-network/regen-ledger?style=social&color=white)](https://github.com/regen-network/regen-ledger/stargazers) | 🌱 Ecological State | Cosmos SDK blockchain for ecological credits, verifiable dMRV claims, and regenerative agriculture. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Carbon-Removal-Climate-Tech&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory helpful for your carbon removal, dMRV, or climate tech work, please consider giving the repository a ⭐ star!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new CDR platforms, dMRV tools, or open-source climate tech repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+Information in this repository is provided for educational and research purposes only. Pricing, valuations, and star counts are approximate and subject to change.
